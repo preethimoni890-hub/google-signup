@@ -1,0 +1,200 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create your Google Account</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .signup-container {
+            background: #ffffff;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 40px;
+            width: 450px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Google Logo Colors */
+        .g-b { color: #4285F4; }
+        .g-r { color: #EA4335; }
+        .g-y { color: #FBBC05; }
+        .g-g { color: #34A853; }
+
+        h2 {
+            text-align: center;
+            font-size: 22px;
+            font-weight: 400;
+            color: #202124;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            text-align: center;
+            color: #5f6368;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 18px;
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            color: #3c4043;
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, select:focus {
+            border-color: #34A853; /* Green focus highlight */
+        }
+
+        /* Green Signup Button styling */
+        .btn-signup {
+            width: 100%;
+            background-color: #2ea44f; /* Green color */
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-signup:hover {
+            background-color: #24843e; /* Darker green on hover */
+        }
+
+        .signin-link {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #5f6368;
+        }
+
+        .signin-link a {
+            color: #2ea44f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .signin-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="signup-container">
+    <!-- Google Styled Logo Text -->
+    <div class="logo">
+        <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+    </div>
+    
+    <h2>Create your Account</h2>
+    <p class="subtitle">to continue to Gmail</p>
+
+    <form action="#">
+        <!-- First Name & Last Name -->
+        <div class="row">
+            <div class="input-group">
+                <label for="firstname">First name</label>
+                <input type="text" id="firstname" required>
+            </div>
+            <div class="input-group">
+                <label for="lastname">Last name</label>
+                <input type="text" id="lastname" required>
+            </div>
+        </div>
+
+        <!-- Username -->
+        <div class="input-group">
+            <label for="username">Username (@gmail.com)</label>
+            <input type="text" id="username" placeholder="yourname" required>
+        </div>
+
+        <!-- DOB & Gender -->
+        <div class="row">
+            <div class="input-group">
+                <label for="dob">Date of birth</label>
+                <input type="date" id="dob" required>
+            </div>
+            <div class="input-group">
+                <label for="gender">Gender</label>
+                <select id="gender" required>
+                    <option value="" disabled selected>Select</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="rather-not-say">Rather not say</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Password & Confirm Password -->
+        <div class="row">
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <div class="input-group">
+                <label for="confirm">Confirm</label>
+                <input type="password" id="confirm" required>
+            </div>
+        </div>
+
+        <!-- Green Signup Button -->
+        <button type="submit" class="btn-signup">Sign up</button>
+
+        <div class="signin-link">
+            Already have an account? <a href="#">Sign in instead</a>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
